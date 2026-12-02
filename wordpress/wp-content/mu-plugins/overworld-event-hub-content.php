@@ -34,16 +34,16 @@ function ow_hub_defaults( $slug ) {
 
 		'team-building' => array(
 			'seo_title'  => 'Team Building Activities in Singapore | Overworld',
-			'meta_desc'  => 'Team building at three Overworld outlets in Singapore — VR arcades, escape rooms, laser maze and Floor Is Lava. Compare packages at Kallang, Orchard and Funan.',
+			'meta_desc'  => 'Team building at two Overworld outlets in Singapore — VR arcades, escape rooms and Floor Is Lava. Compare packages at Kallang and Funan.',
 			'eyebrow'    => 'Team Building At Overworld',
 			'h1'         => 'Team Building Activities in Singapore',
 			'tagline'    => 'Stronger squads. Sharper teams.',
-			'intro'      => 'Bring your team out of the office and into the action. Three outlets across Singapore, each with its own mix of VR and physical challenges — pick the one that fits your crew.',
-			'body'       => 'Overworld runs team building sessions at three locations in Singapore: Kallang Wave Mall, Orchard Central and Funan. Every venue puts your team into shared challenges rather than a meeting room — virtual reality missions, timed physical games, and rooms that only open when people talk to each other. Sessions suit new-hire ice breakers, department offsites and end-of-year celebrations alike. Pick the outlet nearest your office, or the activity mix your team will enjoy most, and browse that outlet\'s packages below.',
+			'intro'      => 'Bring your team out of the office and into the action. Two outlets across Singapore, each with its own mix of VR and physical challenges — pick the one that fits your crew.',
+			'body'       => 'Overworld runs team building sessions at two locations in Singapore: Kallang Wave Mall and Funan. Every venue puts your team into shared challenges rather than a meeting room — virtual reality missions, timed physical games, and rooms that only open when people talk to each other. Sessions suit new-hire ice breakers, department offsites and end-of-year celebrations alike. Pick the outlet nearest your office, or the activity mix your team will enjoy most, and browse that outlet\'s packages below.',
 			'points_title' => 'Why Teams Book Overworld',
 			'points'     => array(
 				array( 'icon' => '🎯', 'title' => 'Built Around Teamwork', 'text' => 'Escape rooms, co-op VR missions and head-to-head games that only work when people communicate.' ),
-				array( 'icon' => '📍', 'title' => 'Three Locations', 'text' => 'Kallang, Orchard and Funan — all near MRT, so the whole team can get there easily.' ),
+				array( 'icon' => '📍', 'title' => 'Two Locations', 'text' => 'Kallang and Funan — all near MRT, so the whole team can get there easily.' ),
 				array( 'icon' => '🕹️', 'title' => 'No Experience Needed', 'text' => 'Every activity is pick-up-and-play. First-timers and gamers end up on level ground.' ),
 				array( 'icon' => '💬', 'title' => 'We Help You Plan', 'text' => 'Tell us your group size and date, and we will recommend the outlet and package that fit.' ),
 			),
@@ -51,7 +51,7 @@ function ow_hub_defaults( $slug ) {
 			'faqs'       => array(
 				array(
 					'q' => 'Which Overworld outlet is best for team building?',
-					'a' => 'It depends on the mix you want. Kallang Wave Mall is the VR-heavy outlet, with the arcade, VR escape rooms and the VR machine ride. Orchard Central is entirely physical — Floor Is Lava, Laser Maze and Tap Tap. Funan sits in between, with free-roam VR, XR party games and Floor Is Lava. If you are unsure, message us with your group size and we will point you to the right one.',
+					'a' => 'It depends on the mix you want. Kallang Wave Mall is the VR-heavy outlet, with the arcade, VR escape rooms and the VR machine ride. Funan offers free-roam VR, XR party games and Floor Is Lava. If you are unsure, message us with your group size and we will point you to the right one.',
 				),
 				array(
 					'q' => 'How do we book a team building session?',
@@ -59,7 +59,7 @@ function ow_hub_defaults( $slug ) {
 				),
 				array(
 					'q' => 'What activities can the team do?',
-					'a' => 'Across the three outlets: VR Arcade, VR Escape rooms, VR Machine Ride, VR Free Roam, XR Party Game, Floor Is Lava, Laser Maze and Tap Tap. Each outlet page lists exactly what is available there.',
+					'a' => 'Across the two outlets: VR Arcade, VR Escape rooms, VR Machine Ride, VR Free Roam, XR Party Game and Floor Is Lava. Each outlet page lists exactly what is available there.',
 				),
 			),
 			'cta_eyebrow' => 'Not Sure Which Outlet?',
@@ -69,16 +69,16 @@ function ow_hub_defaults( $slug ) {
 
 		'birthday-party' => array(
 			'seo_title'  => 'Birthday Party Venues in Singapore | Overworld',
-			'meta_desc'  => 'Birthday parties at three Overworld outlets in Singapore — VR, Floor Is Lava, laser maze and XR party games. Compare venues at Kallang, Orchard and Funan.',
+			'meta_desc'  => 'Birthday parties at two Overworld outlets in Singapore — VR, Floor Is Lava and XR party games. Compare venues at Kallang and Funan.',
 			'eyebrow'    => 'Birthday Parties At Overworld',
 			'h1'         => 'Birthday Party Venues in Singapore',
 			'tagline'    => 'A birthday they\'ll actually remember.',
-			'intro'      => 'Forget cake-and-balloons. Throw a birthday that\'s loud, active, and full of bragging rights — at any of our three outlets across Singapore.',
-			'body'       => 'Overworld hosts birthday parties at three locations in Singapore: Kallang Wave Mall, Orchard Central and Funan. Instead of sitting around a table, the group spends the session inside the games — virtual reality worlds, a floor that turns into lava, laser grids and big-screen party rounds everyone can join. It works for kids\' parties, teen celebrations and adult birthdays that want something louder than dinner. Pick the outlet closest to you, or the games the birthday guest will love most, and browse that outlet\'s packages below.',
+			'intro'      => 'Forget cake-and-balloons. Throw a birthday that\'s loud, active, and full of bragging rights — at either of our two outlets across Singapore.',
+			'body'       => 'Overworld hosts birthday parties at two locations in Singapore: Kallang Wave Mall and Funan. Instead of sitting around a table, the group spends the session inside the games — virtual reality worlds, a floor that turns into lava and big-screen party rounds everyone can join. It works for kids\' parties, teen celebrations and adult birthdays that want something louder than dinner. Pick the outlet closest to you, or the games the birthday guest will love most, and browse that outlet\'s packages below.',
 			'points_title' => 'Why Birthdays Work Here',
 			'points'     => array(
 				array( 'icon' => '🎉', 'title' => 'Everyone Plays', 'text' => 'Party games run in groups, so nobody sits out watching — including the adults.' ),
-				array( 'icon' => '📍', 'title' => 'Three Locations', 'text' => 'Kallang, Orchard and Funan — all near MRT, easy for guests coming from anywhere.' ),
+				array( 'icon' => '📍', 'title' => 'Two Locations', 'text' => 'Kallang and Funan — all near MRT, easy for guests coming from anywhere.' ),
 				array( 'icon' => '🎮', 'title' => 'No Setup Needed', 'text' => 'The games are the entertainment. Turn up, play, and let us run the session.' ),
 				array( 'icon' => '💬', 'title' => 'We Help You Plan', 'text' => 'Tell us the age group and headcount, and we will recommend the outlet and package that fit.' ),
 			),
@@ -86,7 +86,7 @@ function ow_hub_defaults( $slug ) {
 			'faqs'       => array(
 				array(
 					'q' => 'Which Overworld outlet is best for a birthday party?',
-					'a' => 'Kallang Wave Mall is the VR-heavy outlet, with the arcade, VR escape rooms and the VR machine ride. Orchard Central is entirely physical — Floor Is Lava, Laser Maze and Tap Tap — which suits younger, high-energy groups. Funan mixes both, with free-roam VR, XR party games and Floor Is Lava. Message us with the age group and headcount if you would like a recommendation.',
+					'a' => 'Kallang Wave Mall is the VR-heavy outlet, with the arcade, VR escape rooms and the VR machine ride. Funan mixes both, with free-roam VR, XR party games and Floor Is Lava. Message us with the age group and headcount if you would like a recommendation.',
 				),
 				array(
 					'q' => 'How do we book a birthday party?',
@@ -94,7 +94,7 @@ function ow_hub_defaults( $slug ) {
 				),
 				array(
 					'q' => 'What games are included?',
-					'a' => 'Across the three outlets: VR Arcade, VR Escape rooms, VR Machine Ride, VR Free Roam, XR Party Game, Floor Is Lava, Laser Maze and Tap Tap. Each outlet page lists exactly what is available there.',
+					'a' => 'Across the two outlets: VR Arcade, VR Escape rooms, VR Machine Ride, VR Free Roam, XR Party Game and Floor Is Lava. Each outlet page lists exactly what is available there.',
 				),
 			),
 			'cta_eyebrow' => 'Not Sure Which Outlet?',

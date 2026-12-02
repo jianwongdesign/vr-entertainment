@@ -259,10 +259,10 @@ const pages = [
       slug: 'about',
       eyebrow: 'Our Story',
       lede: 'Overworld brings VR, physical challenge rooms, and high-energy group play together across Singapore. The experience is built for friends, families, schools, teams, and anyone who wants something more active than a normal day out.',
-      pills: ['Kallang Wave Mall', 'Orchard Central', 'Funan'],
+      pills: ['Kallang Wave Mall', 'Funan'],
       panel: {
         kicker: 'Singapore Play Network',
-        title: '3 outlets built for fast, social, replayable fun.',
+        title: '2 outlets built for fast, social, replayable fun.',
         body: 'Choose the outlet by activity mix, group size, and occasion, then book the session directly.',
         stats: [
           { value: 'VR', label: 'Arcade, escape, rides' },
@@ -282,7 +282,7 @@ const pages = [
             },
             {
               title: 'Physical Games',
-              body: ['Floor Is Lava, Laser Maze, Tap Tap, and other real-world challenges that reward speed, teamwork, and reflexes.'],
+              body: ['Floor Is Lava and other real-world challenges that reward speed, teamwork, and reflexes.'],
             },
             {
               title: 'Group Events',
@@ -299,13 +299,6 @@ const pages = [
               body: [
                 'Overworld VR at Kallang is the flagship VR-heavy outlet with VR Arcade, VR Escape, VR Machine Ride, and Floor Is Lava.',
                 '<a href="/pricing/kallang-wave-mall">View Kallang pricing</a>',
-              ],
-            },
-            {
-              title: 'Orchard Central',
-              body: [
-                'Overworld Lava at Orchard focuses on physical play with Floor Is Lava, Laser Maze, Tap Tap, parties, and team challenges.',
-                '<a href="/pricing/orchard-central">View Orchard pricing</a>',
               ],
             },
             {
@@ -351,14 +344,6 @@ const pages = [
                 '1 Stadium Place, #01-63/64<br>Kallang Wave Mall, Singapore 397628',
                 '<a href="tel:+6565130561">+65 6513 0561</a><br><a href="https://wa.me/6596101682" target="_blank" rel="noopener">WhatsApp +65 9610 1682</a><br><a href="mailto:support@overworldvr.com">support@overworldvr.com</a>',
                 '<a href="https://bookeo.com/overworldkallangwavemall" target="_blank" rel="noopener">Book Kallang</a>',
-              ],
-            },
-            {
-              title: 'Orchard Central',
-              body: [
-                '181 Orchard Road, #05-30/K1/K3<br>Orchard Central, Singapore 238896',
-                '<a href="tel:+6588014303">+65 8801 4303</a><br><a href="https://wa.me/6588014303" target="_blank" rel="noopener">WhatsApp +65 8801 4303</a><br><a href="mailto:ocsupport@overworld.com.sg">ocsupport@overworld.com.sg</a>',
-                '<a href="https://bookeo.com/overworldorchardcentral" target="_blank" rel="noopener">Book Orchard</a>',
               ],
             },
             {

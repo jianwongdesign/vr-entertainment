@@ -1,5 +1,15 @@
 # Live Change Log
 
+## 2026-12-02 — Orchard Central closure
+
+Removed Orchard Central from the public outlet, booking, voucher and event menus, the homepage, contact and About pages, FAQ, shared Floor Is Lava page, event enquiries and outlet structured data. Kept the client's homepage closure announcement. The two remaining outlets are Kallang Wave Mall and Funan.
+
+Moved 41 Orchard or Orchard-only game records to WordPress drafts, including venue pages, Laser Maze and Tap Tap content, event packages, FAQs and price records. Preserved historical descriptions in shared articles and event galleries. Removed links to withdrawn offerings. Old outlet and booking links temporarily redirect to active choices.
+
+Verified all 232 sitemap URLs during the link scan. Browser checks at 1440, 820 and 390 pixels confirmed the two outlet choices in the navigation and booking page and the working Funan FAQ tab. Rechecked event listings, legacy redirects, and the existing closure notice after the cache purge.
+
+The pre-change database and content backups use stamp `20261202-140311` in the host's `~/overworld-backups/`. The applied field changes and list of draft IDs are in `~/overworld-backups/orchard-closure-20261202/`.
+
 ## 2026-11-25 - Share Images (Open Graph) For The Rental Pages
 
 These pages now have designed 1200x630 share cards: dark background, the

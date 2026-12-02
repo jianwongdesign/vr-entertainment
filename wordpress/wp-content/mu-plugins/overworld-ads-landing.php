@@ -71,7 +71,7 @@ add_filter(
 		foreach ( ow_ads_page_ids() as $id ) {
 			$map[ $id ] = array(
 				'title'   => 'Team Building & Birthday Parties in Singapore | Overworld',
-				'desc'    => 'Book team building activities and birthday parties at Overworld Singapore — VR arcade, VR escape rooms, free-roam VR, laser maze and Floor Is Lava at Kallang, Orchard and Funan. Live availability, instant confirmation.',
+				'desc'    => 'Book team building activities and birthday parties at Overworld Singapore — VR arcade, VR escape rooms, free-roam VR and Floor Is Lava at Kallang and Funan. Live availability, instant confirmation.',
 				'noindex' => true,
 			);
 		}
@@ -105,9 +105,8 @@ add_filter(
 				'indoor activities Singapore',
 				'VR arcade Singapore',
 				'VR escape room Singapore',
-				'laser maze Singapore',
 				'Floor Is Lava Singapore',
-				'Kallang Orchard Funan',
+				'Kallang Funan',
 			);
 		}
 

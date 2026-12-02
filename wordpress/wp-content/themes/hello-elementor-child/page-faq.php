@@ -42,19 +42,6 @@ $outlets = array(
         'accent'     => '#2f6bff',
         'accent_glow'=> '#6f9bff',
     ),
-    'orchard-central' => array(
-        'slug'       => 'orchard-central',
-        'brand'      => 'Overworld Lava',
-        'name'       => 'Orchard Central',
-        'short_name' => 'Orchard',
-        'phone'      => '+65 8801 4303',
-        'phone_raw'  => '+6588014303',
-        'whatsapp'   => 'https://wa.me/message/WJ7MGRFFVGHAF1',
-        'wa_label'   => '+65 8801 4303',
-        'email'      => 'ocsupport@overworld.com.sg',
-        'accent'     => '#ff5722',
-        'accent_glow'=> '#ff8a3d',
-    ),
     'funan' => array(
         'slug'       => 'funan',
         'brand'      => 'Overworld Funan',
@@ -88,6 +75,9 @@ foreach ( $outlets as $oslug => $oconf ) {
 
 foreach ( $faqs as $faq ) {
     $outlet_slug = get_post_meta( $faq->ID, 'faq_outlet', true );
+    if ( 'orchard-central' === $outlet_slug ) {
+        continue;
+    }
     $cat = get_post_meta( $faq->ID, 'faq_category', true );
     if ( ! $cat ) $cat = 'General';
 

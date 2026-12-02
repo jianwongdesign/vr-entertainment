@@ -60,7 +60,7 @@ function ow_seo_post_types() {
 }
 
 /**
- * The three outlets. Addresses, phones and hours are taken from the live
+ * The two outlets. Addresses, phones and hours are taken from the live
  * /contact/ and /faq/ pages — do not invent values here, they feed the
  * LocalBusiness structured data that Google may show in search results.
  *
@@ -75,14 +75,6 @@ function ow_seo_outlets() {
 			'phone'    => '+65 6513 0561',
 			'email'    => 'support@overworldvr.com',
 			'url'      => '/outlet/kallang-wave-mall/',
-		),
-		'orchard' => array(
-			'name'     => 'Overworld Orchard Central',
-			'street'   => '181 Orchard Road, #05-30/K1/K3 Orchard Central',
-			'postcode' => '238896',
-			'phone'    => '+65 8801 4303',
-			'email'    => 'ocsupport@overworld.com.sg',
-			'url'      => '/outlet/orchard-central/',
 		),
 		'funan'   => array(
 			'name'     => 'Overworld Funan',
@@ -333,29 +325,29 @@ function ow_seo_page_map() {
 		// --- Core ---
 		16   => array(
 			'title' => 'VR Arcade & Immersive Game Arenas in Singapore | Overworld',
-			'desc'  => "Singapore's home of VR arcades, VR escape rooms and physical game arenas. Three outlets at Kallang Wave Mall, Orchard Central and Funan. Open daily 11am-10pm.",
+			'desc'  => "Singapore's home of VR arcades, VR escape rooms and physical game arenas. Two outlets at Kallang Wave Mall and Funan. Open daily 11am-10pm.",
 		),
 		934  => array(
 			'title' => 'About Overworld | VR & Physical Game Outlets in Singapore',
-			'desc'  => 'Overworld brings VR, physical challenge rooms and group play together across three Singapore outlets - built for friends, families, schools and teams.',
+			'desc'  => 'Overworld brings VR, physical challenge rooms and group play together across two Singapore outlets - built for friends, families, schools and teams.',
 		),
 		935  => array(
-			'title' => 'Contact Overworld | Kallang, Orchard & Funan Outlets',
-			'desc'  => 'Phone, WhatsApp and email for all three Overworld outlets in Singapore. Contact the outlet you plan to visit for bookings, group events and enquiries.',
+			'title' => 'Contact Overworld | Kallang & Funan Outlets',
+			'desc'  => 'Phone, WhatsApp and email for both Overworld outlets in Singapore. Contact the outlet you plan to visit for bookings, group events and enquiries.',
 		),
 		372  => array(
 			'title' => 'FAQ | Opening Hours, Booking & Age Limits | Overworld',
-			'desc'  => 'Answers on opening hours, booking, age and group limits, what to wear and how each activity works at Overworld Kallang, Orchard and Funan. Open daily 11am-10pm.',
+			'desc'  => 'Answers on opening hours, booking, age and group limits, what to wear and how each activity works at Overworld Kallang and Funan. Open daily 11am-10pm.',
 		),
 		1350 => array(
 			'title' => 'The Overworld Blog | VR & Gaming in Singapore',
-			'desc'  => "News, updates and behind-the-scenes stories from Singapore's home of VR gaming and immersive physical play across Kallang, Orchard and Funan.",
+			'desc'  => "News, updates and behind-the-scenes stories from Singapore's home of VR gaming and immersive physical play across Kallang and Funan.",
 		),
 
 		// --- Booking ---
 		867  => array(
 			'title' => 'Book Your Session | Overworld Singapore',
-			'desc'  => 'Check live availability and book a session at Overworld Kallang Wave Mall, Orchard Central or Funan. Pick your outlet to see time slots and reserve online.',
+			'desc'  => 'Check live availability and book a session at Overworld Kallang Wave Mall or Funan. Pick your outlet to see time slots and reserve online.',
 		),
 		898  => array(
 			'title' => 'Book Overworld Kallang Wave Mall | Live Availability',
@@ -373,7 +365,7 @@ function ow_seo_page_map() {
 		// --- Outlets ---
 		503  => array(
 			'title'   => 'Our Outlets | Overworld Singapore',
-			'desc'    => 'Overworld has three outlets in Singapore - Kallang Wave Mall, Orchard Central and Funan. Compare activities, pricing and opening hours for each.',
+			'desc'    => 'Overworld has two outlets in Singapore - Kallang Wave Mall and Funan. Compare activities, pricing and opening hours for each.',
 			'noindex' => true, // Empty stub page.
 		),
 		504  => array(
@@ -416,7 +408,7 @@ function ow_seo_page_map() {
 		),
 		294  => array(
 			'title' => 'Floor Is Lava Singapore | Interactive Lava Floor | Overworld',
-			'desc'  => "Don't touch the lava. An interactive LED floor that tests reflexes, teamwork and balance - at all three Overworld outlets: Kallang, Orchard and Funan.",
+			'desc'  => "Don't touch the lava. An interactive LED floor that tests reflexes, teamwork and balance - at both Overworld outlets: Kallang and Funan.",
 		),
 		364  => array(
 			'title' => 'Tap Tap Singapore | Reflex Light Wall at Orchard Central',
@@ -448,13 +440,13 @@ function ow_seo_page_map() {
 		),
 		529  => array(
 			'title' => 'Birthday Parties at Overworld Funan',
-			'desc'  => 'Throw a birthday party at Overworld Funan - free-roam VR, Floor Is Lava and XR party games. Compare party packages and enquire online.',
+			'desc'  => 'Throw a birthday party at Overworld Funan - free-roam VR and Floor Is Lava and XR party games. Compare party packages and enquire online.',
 		),
 
 		// --- Gift vouchers (empty stubs) ---
 		523  => array(
 			'title'   => 'Gift Vouchers | Overworld Singapore',
-			'desc'    => 'Give a day of VR, lava floors and immersive challenges. Overworld gift vouchers can be used at our Kallang Wave Mall, Orchard Central and Funan outlets.',
+			'desc'    => 'Give a day of VR, lava floors and immersive challenges. Overworld gift vouchers can be used at our Kallang Wave Mall and Funan outlets.',
 			'noindex' => true,
 		),
 		530  => array(
@@ -507,7 +499,7 @@ function ow_seo_page_keywords() {
 	$map = array(
 		16   => array( 'VR arcade Singapore', 'virtual reality Singapore', 'indoor activities Singapore', 'VR escape room', 'group activities Singapore' ),
 		934  => array( 'about Overworld', 'VR company Singapore', 'immersive entertainment Singapore' ),
-		935  => array( 'Overworld contact', 'VR arcade contact Singapore', 'Kallang Orchard Funan outlets' ),
+		935  => array( 'Overworld contact', 'VR arcade contact Singapore', 'Kallang Funan outlets' ),
 		372  => array( 'Overworld FAQ', 'VR arcade opening hours', 'booking questions', 'age limit VR Singapore' ),
 		1350 => array( 'Overworld blog', 'VR gaming Singapore', 'things to do Singapore' ),
 
@@ -527,7 +519,7 @@ function ow_seo_page_keywords() {
 		338  => array( 'VR motion ride Singapore', 'VR simulator ride', 'VR ride Kallang Wave Mall' ),
 		577  => array( 'XR party game Singapore', 'mixed reality games', 'party games Funan', 'group games Singapore' ),
 		312  => array( 'laser maze Singapore', 'laser tag alternative', 'laser maze Orchard Central' ),
-		294  => array( 'Floor Is Lava Singapore', 'interactive floor game', 'active games Singapore', 'Floor Is Lava Kallang Orchard Funan' ),
+		294  => array( 'Floor Is Lava Singapore', 'interactive floor game', 'active games Singapore', 'Floor Is Lava Kallang Funan' ),
 		364  => array( 'Tap Tap Singapore', 'reflex game Singapore', 'light wall game Orchard' ),
 
 		524  => array( 'team building Kallang Wave Mall', 'corporate team building Singapore', 'VR team building' ),
@@ -868,7 +860,7 @@ function ow_seo_generated( $post ) {
 			}
 			$desc = ow_seo_pad(
 				$desc,
-				'A current promotion at Overworld Singapore - check the terms and book at Kallang Wave Mall, Orchard Central or Funan.'
+				'A current promotion at Overworld Singapore - check the terms and book at Kallang Wave Mall or Funan.'
 			);
 			break;
 
@@ -888,7 +880,7 @@ function ow_seo_generated( $post ) {
 			$desc  = ow_seo_pad(
 				ow_seo_post_description( $post ),
 				sprintf(
-					'%s at Overworld Singapore - VR arcades, escape rooms and physical game arenas at Kallang Wave Mall, Orchard Central and Funan.',
+					'%s at Overworld Singapore - VR arcades, escape rooms and physical game arenas at Kallang Wave Mall and Funan.',
 					$name
 				)
 			);
@@ -1386,7 +1378,7 @@ function ow_seo_current() {
 		$desc  = $term->description
 			? ow_seo_trim( $term->description )
 			: sprintf(
-				'%s experiences at Overworld Singapore. Browse the line-up and book at Kallang Wave Mall, Orchard Central or Funan.',
+				'%s experiences at Overworld Singapore. Browse the line-up and book at Kallang Wave Mall or Funan.',
 				$term->name
 			);
 		$url = get_term_link( $term );
@@ -1404,7 +1396,7 @@ function ow_seo_current() {
 		$obj   = get_queried_object();
 		$label = ( $obj && isset( $obj->labels->name ) ) ? $obj->labels->name : 'Archive';
 		$title = sprintf( '%s | Overworld Singapore', $label );
-		$desc  = sprintf( '%s at Overworld Singapore - VR arcades, escape rooms and physical game arenas across three outlets.', $label );
+		$desc  = sprintf( '%s at Overworld Singapore - VR arcades, escape rooms and physical game arenas across two outlets.', $label );
 
 		/**
 		 * Same idea as ow_seo_generated, for a post type archive: the plugin
@@ -1630,7 +1622,7 @@ function ow_seo_entity_graph() {
 		'@id'   => $org,
 		'name'  => $brand,
 		'url'   => $home,
-		'description' => "Singapore's home of VR arcades, VR escape rooms and immersive physical game arenas, with outlets at Kallang Wave Mall, Orchard Central and Funan.",
+		'description' => "Singapore's home of VR arcades, VR escape rooms and immersive physical game arenas, with outlets at Kallang Wave Mall and Funan.",
 	);
 
 	$icon = get_site_icon_url( 512 );
@@ -1695,7 +1687,7 @@ function ow_seo_entity_graph() {
  * Build the schema.org graph for the current view.
  *
  * Organization and WebSite are emitted everywhere so the entity is consistent
- * across the site; the three outlets are attached on the homepage, the outlet
+ * across the site; the two outlets are attached on the homepage, the outlet
  * hub and each outlet's own page.
  *
  * @param array $seo Resolved metadata.
@@ -1731,7 +1723,7 @@ function ow_seo_schema_graph( array $seo ) {
 
 	// LocalBusiness entries where they are relevant.
 	$post_id     = $seo['post'] instanceof WP_Post ? $seo['post']->ID : 0;
-	$outlet_page = array( 504 => 'kallang', 505 => 'orchard', 506 => 'funan' );
+	$outlet_page = array( 504 => 'kallang', 506 => 'funan' );
 
 	$emit = array();
 	if ( is_front_page() || 503 === $post_id ) {

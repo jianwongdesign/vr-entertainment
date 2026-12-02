@@ -91,21 +91,6 @@ $outlets = array(
         'accent_dim'  => 'rgba(255,87,34,',
     ),
     array(
-        'slug'        => 'orchard-central',
-        'brand'       => 'Overworld Lava',
-        'name'        => 'Orchard Central',
-        'short_name'  => 'Orchard',
-        'address'     => '181 Orchard Road, #05-30/K1/K3, Singapore 238896',
-        'phone'       => '+65 8801 4303',
-        'whatsapp'    => 'https://wa.me/message/WJ7MGRFFVGHAF1',
-        'activities'  => array( 'Floor Is Lava', 'Laser Maze', 'Tap Tap' ),
-        'blurb_key'   => 'orchard',
-        'blurb'       => 'All-physical, all-energy play in the heart of town — built for head-to-head team showdowns.',
-        'accent'      => '#22e3ff',
-        'accent_glow' => '#5ff0ff',
-        'accent_dim'  => 'rgba(34,227,255,',
-    ),
-    array(
         'slug'        => 'funan',
         'brand'       => 'Overworld Funan',
         'name'        => 'Funan',
@@ -254,7 +239,7 @@ foreach ( $outlets as $i => $o ) {
   .ow-hub__section-count strong{color:var(--lava-glow);font-weight:700;}
 
   .ow-hub__grid{
-    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+    display:grid;grid-template-columns:repeat(2,1fr);gap:24px;
   }
 
   /* Each card carries its outlet accent via --accent vars */
@@ -508,7 +493,7 @@ foreach ( $outlets as $i => $o ) {
       <h1 class="ow-hub__title"><?php echo esc_html( $hub_h1 ); ?></h1>
       <p class="ow-hub__tag"><?php echo esc_html( $hub_tagline ); ?></p>
       <p class="ow-hub__desc"><?php echo esc_html( $hub_intro ); ?></p>
-      <div class="ow-hub__loc"><strong>3 Outlets</strong> · Kallang · Orchard · Funan</div>
+      <div class="ow-hub__loc"><strong>2 Outlets</strong> · Kallang · Funan</div>
     </div>
   </div>
 

@@ -70,24 +70,6 @@ $ads_outlets = array(
 		'best_for'   => 'Best for VR-first team building and birthdays that want the full arcade.',
 		'games'      => array( 'vr-arcade', 'vr-escape', 'vr-machine-ride', 'floor-is-lava' ),
 	),
-	'orchard-central'   => array(
-		'slug'       => 'orchard-central',
-		'brand'      => 'Overworld Lava',
-		'name'       => 'Orchard Central',
-		'short'      => 'Orchard',
-		'address'    => '181 Orchard Road, #05-30/K1/K3, Singapore 238896',
-		'mrt'        => 'Somerset MRT (NS23)',
-		'phone'      => '+65 8801 4303',
-		'phone_raw'  => '+6588014303',
-		'whatsapp'   => 'https://wa.me/message/WJ7MGRFFVGHAF1',
-		'book_page'  => '/book-now-orchard/',
-		'bookeo_key' => '231T6UX7U19D0A676CD2',
-		'accent'     => '#ff5722',
-		'glow'       => '#ff8a3d',
-		'pitch'      => 'All-physical, all-energy play in the heart of town — no headsets, just sweat and shouting.',
-		'best_for'   => 'Best for high-energy, head-to-head groups and younger birthday crowds.',
-		'games'      => array( 'floor-is-lava', 'laser-maze', 'tap-tap' ),
-	),
 	'funan'             => array(
 		'slug'       => 'funan',
 		'brand'      => 'Overworld Funan',
@@ -109,7 +91,7 @@ $ads_outlets = array(
 );
 
 // ===== Games =====
-// The eight formats across the three outlets. 'stat' repeats the count each
+// The six formats across the two outlets. 'stat' repeats the count each
 // activity page already states, so nothing here is a new claim.
 $ads_games = array(
 	'vr-arcade'       => array(
@@ -156,25 +138,9 @@ $ads_games = array(
 		'name'    => 'Floor Is Lava',
 		'icon'    => '🌋',
 		'url'     => '/floor-is-lava/',
-		'stat'    => 'All 3 outlets',
+		'stat'    => 'Both outlets',
 		'desc'    => "Don't touch the lava. An interactive LED floor that tests reflexes, teamwork and balance.",
-		'outlets' => array( 'kallang-wave-mall', 'orchard-central', 'funan' ),
-	),
-	'laser-maze'      => array(
-		'name'    => 'Laser Maze',
-		'icon'    => '🔦',
-		'url'     => '/laser-maze/',
-		'stat'    => '30+ modes',
-		'desc'    => 'Slide, crawl and weave through a dark arena lit only by lasers. Fewest touches wins.',
-		'outlets' => array( 'orchard-central' ),
-	),
-	'tap-tap'         => array(
-		'name'    => 'Tap Tap',
-		'icon'    => '⚡',
-		'url'     => '/tap-tap/',
-		'stat'    => 'Reflex wall',
-		'desc'    => 'Lights flash, patterns shift, the clock runs down. Tap the right ones faster than your friends.',
-		'outlets' => array( 'orchard-central' ),
+		'outlets' => array( 'kallang-wave-mall', 'funan' ),
 	),
 );
 
@@ -195,7 +161,7 @@ $ads_hero = array(
 	''   => array(
 		'eyebrow' => 'Team Building &amp; Birthday Parties',
 		'h1'      => 'Team Building &amp; Birthday Parties in Singapore',
-		'tagline' => 'Three outlets. Eight games. One booking.',
+		'tagline' => 'Two outlets. Six games. One booking.',
 	),
 	'tb' => array(
 		'eyebrow' => 'Corporate Team Building',
@@ -391,7 +357,7 @@ $ads_faqs = array(
 	),
 	array(
 		'q' => 'Which outlet should we pick?',
-		'a' => 'Kallang Wave Mall is the VR-heavy one: VR Arcade, VR Escape rooms, the VR Machine Ride and Floor Is Lava. Orchard Central is entirely physical: Floor Is Lava, Laser Maze and Tap Tap. Funan mixes both, with VR Free Roam, XR Party Game and Floor Is Lava. If you are unsure, message us with your group size and we will point you to the right one.',
+		'a' => 'Kallang Wave Mall is the VR-heavy one: VR Arcade, VR Escape rooms, the VR Machine Ride and Floor Is Lava. Funan mixes both, with VR Free Roam, XR Party Game and Floor Is Lava. If you are unsure, message us with your group size and we will point you to the right one.',
 	),
 	array(
 		'q' => 'How big can the group be?',
@@ -407,11 +373,11 @@ $ads_faqs = array(
 	),
 	array(
 		'q' => 'What are the opening hours?',
-		'a' => 'All three outlets are open daily from 11am to 10pm. The booking calendar on this page only shows slots that are actually still available.',
+		'a' => 'Both outlets are open daily from 11am to 10pm. The booking calendar on this page only shows slots that are actually still available.',
 	),
 	array(
 		'q' => 'How do we get there?',
-		'a' => 'Kallang Wave Mall is at Stadium MRT, Orchard Central is at Somerset MRT, and Funan is at City Hall MRT. All three are inside malls, so the whole group can get there under cover.',
+		'a' => 'Kallang Wave Mall is at Stadium MRT and Funan is at City Hall MRT. Both are inside malls, so the whole group can get there under cover.',
 	),
 	array(
 		'q' => 'Can we book for a specific date and hold it?',
@@ -679,7 +645,7 @@ $ads_faqs = array(
 
   /* ===== GAMES ===== */
   .ow-ads__games{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
   }
   .ow-ads__game{
     display:flex;flex-direction:column;
@@ -725,7 +691,7 @@ $ads_faqs = array(
   }
 
   /* ===== OUTLETS ===== */
-  .ow-ads__outlets{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .ow-ads__outlets{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
   .ow-ads__outlet{
     position:relative;display:flex;flex-direction:column;
     border:1px solid var(--line);border-radius:22px;
@@ -1024,8 +990,8 @@ $ads_faqs = array(
       <h1 class="ow-ads__h1"><?php echo wp_kses_post( $ads_hero['h1'] ); ?></h1>
       <p class="ow-ads__tagline"><?php echo esc_html( $ads_hero['tagline'] ); ?></p>
       <p class="ow-ads__lede">
-        VR arcades, VR escape rooms, free-roam VR, laser maze and the Floor Is Lava
-        across three outlets — Kallang Wave Mall, Orchard Central and Funan.
+        VR arcades, VR escape rooms, free-roam VR and the Floor Is Lava
+        across two outlets — Kallang Wave Mall and Funan.
         Book a session in under two minutes, or take a full package with a
         private room, hosted games and food time built in.
       </p>
@@ -1038,8 +1004,8 @@ $ads_faqs = array(
         </a>
       </div>
       <div class="ow-ads__trust">
-        <span><strong>3</strong> Outlets</span>
-        <span><strong>8</strong> Game Formats</span>
+        <span><strong>2</strong> Outlets</span>
+        <span><strong>6</strong> Game Formats</span>
         <?php
         // Price anchors, read off the live packages. Shown only for a type
         // that actually has a package whose price parses — an ad landing page
@@ -1214,9 +1180,9 @@ $ads_faqs = array(
     <div class="ow-ads__wrap">
       <div class="ow-ads__head ow-ads__head--center">
         <div class="ow-ads__kicker">Every Game, Every Outlet</div>
-        <h2 class="ow-ads__h2">Eight Ways To Play</h2>
+        <h2 class="ow-ads__h2">Six Ways To Play</h2>
         <p class="ow-ads__sub">
-          Virtual reality and physical challenge games across the three outlets.
+          Virtual reality and physical challenge games across the two outlets.
           Mix two or three in one visit — most groups do.
         </p>
       </div>
@@ -1248,10 +1214,10 @@ $ads_faqs = array(
   <section class="ow-ads__section">
     <div class="ow-ads__wrap">
       <div class="ow-ads__head ow-ads__head--center">
-        <div class="ow-ads__kicker">Three Locations Across Singapore</div>
+        <div class="ow-ads__kicker">Two Locations Across Singapore</div>
         <h2 class="ow-ads__h2">Pick The Outlet Nearest You</h2>
         <p class="ow-ads__sub">
-          All three sit inside malls, right on the MRT line, so the whole group
+          Both sit inside malls, right on the MRT line, so the whole group
           gets there under cover — and stays there after the session.
         </p>
       </div>
@@ -1361,7 +1327,7 @@ $ads_faqs = array(
       <div class="ow-ads__steps">
         <div class="ow-ads__step">
           <h3>Pick Your Outlet</h3>
-          <p>Kallang for VR, Orchard for pure physical play, Funan for both. Or tell us your group and we will pick for you.</p>
+          <p>Kallang for VR arcade and escape rooms, Funan for free-roam VR and XR party games. Or tell us your group and we will pick for you.</p>
         </div>
         <div class="ow-ads__step">
           <h3>Book Your Slot</h3>
@@ -1400,8 +1366,8 @@ $ads_faqs = array(
         </div>
         <div class="ow-ads__point">
           <div class="ow-ads__point-icon">📍</div>
-          <h3>Three MRT-Linked Outlets</h3>
-          <p>Stadium, Somerset and City Hall. Indoor, air-conditioned, and easy for a group arriving from everywhere.</p>
+          <h3>Two MRT-Linked Outlets</h3>
+          <p>Stadium and City Hall. Indoor, air-conditioned, and easy for a group arriving from everywhere.</p>
         </div>
         <div class="ow-ads__point">
           <div class="ow-ads__point-icon">🌦️</div>
@@ -1425,8 +1391,7 @@ $ads_faqs = array(
       </h2>
       <p>
         Overworld runs <strong>team building activities in Singapore</strong> and
-        <strong>birthday parties</strong> at three outlets: Kallang Wave Mall,
-        Orchard Central and Funan. Every session puts the group inside a shared
+        <strong>birthday parties</strong> at two outlets: Kallang Wave Mall and Funan. Every session puts the group inside a shared
         challenge instead of around a table — virtual reality missions, timed
         physical games, and rooms that only open when people start talking to each
         other. It works as a corporate team building day, a department offsite, a
@@ -1440,14 +1405,7 @@ $ads_faqs = array(
         <a href="<?php echo esc_url( home_url( '/vr-escape/' ) ); ?>">VR escape room</a> challenges
         and the <a href="<?php echo esc_url( home_url( '/vr-machine-ride/' ) ); ?>">VR Machine Ride</a>,
         with the Floor Is Lava alongside them.
-        <strong><?php echo esc_html( $ads_outlets['orchard-central']['name'] ); ?></strong>
-        is entirely physical — <a href="<?php echo esc_url( home_url( '/floor-is-lava/' ) ); ?>">Floor Is Lava</a>,
-        <a href="<?php echo esc_url( home_url( '/laser-maze/' ) ); ?>">Laser Maze</a> and
-        <a href="<?php echo esc_url( home_url( '/tap-tap/' ) ); ?>">Tap Tap</a> — which suits
-        high-energy groups and younger birthday crowds looking for a party venue on
-        Orchard Road.
-        <strong><?php echo esc_html( $ads_outlets['funan']['name'] ); ?></strong> sits between
-        the two, with <a href="<?php echo esc_url( home_url( '/vr-free-roam/' ) ); ?>">VR Free Roam</a>,
+        <strong><?php echo esc_html( $ads_outlets['funan']['name'] ); ?></strong> offers <a href="<?php echo esc_url( home_url( '/vr-free-roam/' ) ); ?>">VR Free Roam</a>,
         <a href="<?php echo esc_url( home_url( '/xr-party-game/' ) ); ?>">XR Party Game</a> and
         Floor Is Lava, a short walk from the CBD at City Hall.
       </p>
@@ -1495,7 +1453,7 @@ $ads_faqs = array(
       <div class="ow-ads__kicker">Ready When You Are</div>
       <h2>Get Your Group Booked In</h2>
       <p>
-        Three outlets, eight games, open daily 11am–10pm. Check live availability
+        Two outlets, six games, open daily 11am–10pm. Check live availability
         and lock in your date — or message us and we will build the session around
         your group.
       </p>
@@ -1517,7 +1475,7 @@ $ads_faqs = array(
   <div class="ow-ads__sticky" id="ow-ads-sticky">
     <div class="ow-ads__sticky-text">
       <p class="ow-ads__sticky-title">Team Building &amp; Birthdays</p>
-      <p class="ow-ads__sticky-sub">3 Outlets &middot; Open Daily 11am–10pm</p>
+      <p class="ow-ads__sticky-sub">2 Outlets &middot; Open Daily 11am–10pm</p>
     </div>
     <div class="ow-ads__sticky-ctas">
       <a class="ow-ads__btn ow-ads__btn--primary" href="#book" data-ow-cta="book_sticky">Book Now →</a>
