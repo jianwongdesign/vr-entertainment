@@ -1,5 +1,11 @@
 # Live Change Log
 
+## 2026-12-09 — Intermittent HTTPS outage resolved
+
+The root domain had two A records. Hostinger at `72.60.238.181` served the homepage, while `216.24.57.1` failed the TLS handshake for both the root domain and `www`. Removing `216.24.57.1` from CLDY DNS resolved the intermittent outage. We then flushed the WordPress object cache and purged the LiteSpeed page cache.
+
+On 10 December, all three authoritative CLDY nameservers returned only `72.60.238.181`. The homepage and `/booking/` returned HTTP 200 over HTTPS with the expected page titles. The `www` address redirected to the main homepage.
+
 ## 2026-12-02 — Orchard Central closure
 
 Removed Orchard Central from the public outlet, booking, voucher and event menus, the homepage, contact and About pages, FAQ, shared Floor Is Lava page, event enquiries and outlet structured data. Kept the client's homepage closure announcement. The two remaining outlets are Kallang Wave Mall and Funan.
