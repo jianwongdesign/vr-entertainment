@@ -1,5 +1,11 @@
 # Live Change Log
 
+## 2026-12-24 — Kallang combo artwork
+
+The 16:9 combo frames clipped the titles and durations on Kallang’s five roughly 3:2 posters. The outlet template now shows the full images in 3:2 frames at Kallang and keeps the full artwork visible on hover. The existing uploads are sufficient.
+
+Verified the public Kallang and Funan pages at 1440, 1180, 820 and 390 px. All five Kallang images fit at each width, and Funan still uses its 16:9 frames. The pre-change database, content archive and template copy use stamp `20261224-062929` in `~/overworld-backups/`.
+
 ## 2026-12-09 — Intermittent HTTPS outage resolved
 
 The root domain had two A records. Hostinger at `72.60.238.181` served the homepage, while `216.24.57.1` failed the TLS handshake for both the root domain and `www`. Removing `216.24.57.1` from CLDY DNS resolved the intermittent outage. We then flushed the WordPress object cache and purged the LiteSpeed page cache.

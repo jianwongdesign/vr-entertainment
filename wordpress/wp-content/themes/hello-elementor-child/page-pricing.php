@@ -717,6 +717,12 @@ if ( '' === $combos_intro ) {
     padding:0 40px 80px;
     background:var(--bg);
   }
+  /* Kallang's combo posters carry titles and times right up to their edges. */
+  .ow-pri__combos--posters{
+    --combo-image-ratio:3/2;
+    --combo-image-fit:contain;
+    --combo-image-hover-scale:1;
+  }
   .ow-pri__combos-inner{
     max-width:1200px;margin:0 auto;
     padding-top:70px;border-top:1px solid var(--line);
@@ -754,12 +760,10 @@ if ( '' === $combos_intro ) {
      stacking back into a normal card on phones. */
   .ow-pri__combos-banners{display:flex;flex-direction:column;gap:22px;margin-bottom:22px;}
   .ow-pri__combo-card.is-wide{max-width:none;flex-direction:row;}
-  /* 16:9 like the normal cards, so one 1920x1080 image works for both.
-     Side by side on desktop (fills the card height, trims only a few % off
-     the sides); stacked under 1180px, where the text column would otherwise
-     be much taller than the image. */
+  /* Use the same image proportions as the regular cards. Stack below 1180px
+     to give the banner text the full card width. */
   .ow-pri__combo-card.is-wide .ow-pri__combo-img{
-    flex:0 0 58%;aspect-ratio:16/9;
+    flex:0 0 58%;
     border-bottom:0;border-right:1px solid var(--line);
   }
   .ow-pri__combo-card.is-wide .ow-pri__combo-body{padding:34px 40px;justify-content:center;}
@@ -797,19 +801,19 @@ if ( '' === $combos_intro ) {
     box-shadow:0 20px 60px -20px var(--accent);
   }
   .ow-pri__combo-img{
-    position:relative;aspect-ratio:16/9;
+    position:relative;aspect-ratio:var(--combo-image-ratio,16/9);
     background:rgba(255,255,255,.02);overflow:hidden;
     border-bottom:1px solid var(--line);
   }
   .ow-pri__combo-img img{
     width:100% !important;height:100% !important;
-    object-fit:cover !important;object-position:center !important;
+    object-fit:var(--combo-image-fit,cover) !important;object-position:center !important;
     display:block !important;
     position:absolute !important;top:0 !important;left:0 !important;
     max-width:none !important;max-height:none !important;
     transition:transform .4s ease;
   }
-  .ow-pri__combo-card:hover .ow-pri__combo-img img{transform:scale(1.05);}
+  .ow-pri__combo-card:hover .ow-pri__combo-img img{transform:scale(var(--combo-image-hover-scale,1.05));}
   /* Deliberately loud — this is the reason to read the card. Sits inside the
      body directly under the combo name, where the eye lands after the title,
      rather than floating over the photo. */
@@ -1439,7 +1443,7 @@ if ( '' === $combos_intro ) {
 
   <!-- ===== COMBO DEALS ===== -->
   <?php if ( ! empty( $outlet_combos ) ) : ?>
-  <div class="ow-pri__combos">
+  <div class="ow-pri__combos<?php echo 'kallang-wave-mall' === $slug ? ' ow-pri__combos--posters' : ''; ?>">
     <div class="ow-pri__combos-inner">
 
       <div class="ow-pri__section-head">
